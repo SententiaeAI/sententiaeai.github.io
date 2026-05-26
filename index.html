@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sententiae.ai | Wisdom, distilled.</title>
+    <meta
+      name="description"
+      content="sententiae.ai helps teams capture, refine, and reuse meaningful ideas with AI-powered clarity."
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0c1022;
+        --bg-accent: #1b2458;
+        --text: #f1f4ff;
+        --muted: #c3c9ee;
+        --cta: #7a9cff;
+        --cta-hover: #9ab3ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        background: radial-gradient(circle at top, var(--bg-accent), var(--bg) 60%);
+        color: var(--text);
+        min-height: 100vh;
+      }
+
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 5rem 1.5rem 4rem;
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 0.35rem 0.75rem;
+        border: 1px solid #99abff44;
+        border-radius: 9999px;
+        color: var(--muted);
+        font-size: 0.875rem;
+        letter-spacing: 0.03em;
+      }
+
+      h1 {
+        margin: 1rem 0;
+        font-size: clamp(2rem, 5vw, 3.6rem);
+        line-height: 1.1;
+      }
+
+      p {
+        color: var(--muted);
+        font-size: 1.125rem;
+        line-height: 1.7;
+        max-width: 680px;
+      }
+
+      .actions {
+        margin-top: 2rem;
+        display: flex;
+        gap: 0.85rem;
+        flex-wrap: wrap;
+      }
+
+      .button {
+        display: inline-block;
+        text-decoration: none;
+        font-weight: 600;
+        border-radius: 0.75rem;
+        padding: 0.75rem 1.15rem;
+      }
+
+      .button.primary {
+        background: var(--cta);
+        color: #0c1022;
+      }
+
+      .button.primary:hover {
+        background: var(--cta-hover);
+      }
+
+      .button.secondary {
+        border: 1px solid #b8c4ff4a;
+        color: var(--text);
+      }
+
+      .grid {
+        margin-top: 3rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1rem;
+      }
+
+      .card {
+        padding: 1rem;
+        border: 1px solid #ffffff22;
+        border-radius: 0.9rem;
+        background: #ffffff0c;
+      }
+
+      .card h2 {
+        margin: 0;
+        font-size: 1.05rem;
+      }
+
+      .card p {
+        margin: 0.65rem 0 0;
+        font-size: 0.95rem;
+      }
+
+      footer {
+        margin-top: 3rem;
+        color: #adb7ec;
+        font-size: 0.875rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="pill">Now building sententiae.ai</span>
+      <h1>Turn scattered thoughts into reusable wisdom.</h1>
+      <p>
+        sententiae.ai helps individuals and teams capture meaningful ideas, sharpen them with AI,
+        and publish them as clear, searchable knowledge.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="mailto:hello@sententiae.ai">Request early access</a>
+        <a class="button secondary" href="#product-highlights">See product highlights</a>
+      </div>
+
+      <section id="product-highlights" class="grid" aria-label="Product highlights">
+        <article class="card">
+          <h2>Capture</h2>
+          <p>Save fleeting insights from chats, docs, and meetings in one place.</p>
+        </article>
+        <article class="card">
+          <h2>Refine</h2>
+          <p>Use AI to condense, compare, and strengthen each idea with context.</p>
+        </article>
+        <article class="card">
+          <h2>Share</h2>
+          <p>Publish polished statements your team can discover and build on quickly.</p>
+        </article>
+      </section>
+
+      <footer>© <span id="year"></span> sententiae.ai</footer>
+    </main>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
