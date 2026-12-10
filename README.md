@@ -14,7 +14,7 @@ Sententiae est le moteur d’intelligence argumentative d’Artifici Online Serv
 
 Il transforme les contributions humaines en structures de raisonnement claires et exploitables, prêtes à éclairer la décision.
 
-Développé par Artifici Online Services inc., Sententiae alimente nos plateformes d’intelligence collective, d’aide à la décision et d’orchestration humain-IA, ainsi que certaines solutions de nos partenaires.
+Développé par Artifici Online Services inc., Sententiae est le moteur de notre [Plateforme collaborative d’aide à la décision](https://platform.artifici.ai/fr-ca/argumently). Il alimente aussi nos plateformes d’intelligence collective et d’orchestration humain-IA, ainsi que certaines solutions de nos partenaires.
 
 ### Ce que fait Sententiae
 
@@ -57,6 +57,7 @@ Sententiae est une technologie propriétaire développée par [Artifici Online S
 
 ### En savoir plus
 
+- Plateforme collaborative d’aide à la décision : <https://platform.artifici.ai/fr-ca/argumently>
 - Site web Artifici : <https://artifici.ai>
 - Discuter d’un partenariat ou d’un projet : [formulaire de contact](https://forms.office.com/Pages/ResponsePage.aspx?id=WnCDb8h7N0iDQf3lxLt-ZJmnwjJlQ-FKgwnmMO-pVm9UREtBUklOVjJONjFDWlQxVjNURUZFWDVPTS4u)
 
@@ -82,7 +83,7 @@ Sententiae is Artifici Online Services inc.’s argument intelligence engine.
 
 It transforms human contributions into clear, actionable reasoning structures ready to inform decision-making.
 
-Developed by Artifici Online Services inc., Sententiae powers our collective intelligence, decision support, and human-AI orchestration platforms, as well as selected partner solutions.
+Developed by Artifici Online Services inc., Sententiae is the engine behind our [Collaborative decision-support platform](https://platform.artifici.ai/fr-ca/argumently). It also powers our collective intelligence and human-AI orchestration platforms, as well as selected partner solutions.
 
 ### What Sententiae does
 
@@ -125,7 +126,8 @@ Sententiae is a proprietary technology developed by [Artifici Online Services in
 
 ### Learn more
 
-- Artifici website: <https://artifici.ai>
+- Collaborative decision-support platform: <https://platform.artifici.ai/fr-ca/argumently>
+- Artifici website: <https://artifici.ai/en/>
 - Discuss a partnership or project: [contact form](https://forms.office.com/Pages/ResponsePage.aspx?id=WnCDb8h7N0iDQf3lxLt-ZJmnwjJlQ-FKgwnmMO-pVm9UREtBUklOVjJONjFDWlQxVjNURUZFWDVPTS4u)
 
 ### Repository status

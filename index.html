@@ -18,8 +18,98 @@
   <meta name="description"
     content="Sententiae, le moteur d’intelligence argumentative d’Artifici : structurez le raisonnement humain au cœur de vos plateformes." />
   <meta name="theme-color" content="#206dba">
+  <!-- seo:start -->
+  <link rel="canonical" href="https://sententiae.ai/" />
+  <link rel="alternate" hreflang="fr" href="https://sententiae.ai/" />
+  <link rel="alternate" hreflang="en" href="https://sententiae.ai/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://sententiae.ai/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sententiae.ai" />
+  <meta property="og:title" content="Sententiae.ai — Intelligence argumentative" />
+  <meta property="og:description" content="Sententiae, le moteur d’intelligence argumentative d’Artifici : structurez le raisonnement humain au cœur de vos plateformes." />
+  <meta property="og:url" content="https://sententiae.ai/" />
+  <meta property="og:locale" content="fr_CA" />
+  <meta property="og:locale:alternate" content="en_CA" />
+  <meta property="og:image" content="https://sententiae.ai/android-chrome-512x512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Sententiae.ai — Intelligence argumentative" />
+  <meta name="twitter:description" content="Sententiae, le moteur d’intelligence argumentative d’Artifici : structurez le raisonnement humain au cœur de vos plateformes." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://artifici.ai/#organization",
+        "name": "Artifici Online Services inc.",
+        "alternateName": "Artifici",
+        "url": "https://artifici.ai/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sententiae.ai/#website",
+        "url": "https://sententiae.ai/",
+        "name": "Sententiae.ai",
+        "inLanguage": [
+          "fr",
+          "en"
+        ],
+        "publisher": {
+          "@id": "https://artifici.ai/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://sententiae.ai/#sententiae",
+        "name": "Sententiae",
+        "url": "https://sententiae.ai/",
+        "description": "Sententiae transforme les contributions humaines en structures de raisonnement claires et exploitables, prêtes à éclairer la décision.",
+        "applicationCategory": "BusinessApplication",
+        "creator": {
+          "@id": "https://artifici.ai/#organization"
+        },
+        "publisher": {
+          "@id": "https://artifici.ai/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://platform.artifici.ai/fr-ca/argumently#platform",
+        "name": "Plateforme collaborative d’aide à la décision",
+        "url": "https://platform.artifici.ai/fr-ca/argumently",
+        "applicationCategory": "BusinessApplication",
+        "publisher": {
+          "@id": "https://artifici.ai/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://sententiae.ai/#webpage",
+        "url": "https://sententiae.ai/",
+        "name": "Sententiae.ai — Intelligence argumentative",
+        "description": "Sententiae, le moteur d’intelligence argumentative d’Artifici : structurez le raisonnement humain au cœur de vos plateformes.",
+        "inLanguage": "fr",
+        "isPartOf": {
+          "@id": "https://sententiae.ai/#website"
+        },
+        "about": {
+          "@id": "https://sententiae.ai/#sententiae"
+        },
+        "mentions": {
+          "@id": "https://platform.artifici.ai/fr-ca/argumently#platform"
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- seo:end -->
 
-  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -50,13 +140,14 @@
     };
   </script>
   <script defer>
+    // Toute la copie du site. Après modification : node tools/prerender.mjs (régénère index.html et en/index.html).
     const translations = {
       fr: {
         page_title: "Sententiae.ai — Intelligence argumentative",
         page_desc: "Sententiae, le moteur d’intelligence argumentative d’Artifici : structurez le raisonnement humain au cœur de vos plateformes.",
         hero_title_html: 'Le moteur d’<span class="text-amber-500">intelligence argumentative</span> d’<span class="underline decoration-amber-500 underline-offset-8">Artifici</span>',
         hero_p1: "Sententiae transforme les contributions humaines en structures de raisonnement claires et exploitables, prêtes à éclairer la décision.",
-        hero_p2: "Développé par Artifici Online Services inc., Sententiae alimente nos plateformes d’intelligence collective, d’aide à la décision et d’orchestration humain-IA, ainsi que certaines solutions de nos partenaires.",
+        hero_p2_html: 'Développé par Artifici Online Services inc., Sententiae est le moteur de notre <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://platform.artifici.ai/fr-ca/argumently" target="_blank" rel="noopener noreferrer">Plateforme collaborative d’aide à la décision</a>. Il alimente aussi nos plateformes d’intelligence collective et d’orchestration humain-IA, ainsi que certaines solutions de nos partenaires.',
         what_title: "Ce que fait Sententiae",
         c1_title: "Comprendre les échanges",
         c1_p: "Sententiae analyse les discussions, commentaires, documents et contributions libres pour en extraire les idées, tensions et signaux de décision.",
@@ -73,16 +164,18 @@
         tech_title: "Une technologie Artifici",
         tech_p: "Sententiae est une technologie propriétaire développée par Artifici Online Services inc., entreprise canadienne spécialisée en intelligence artificielle, orchestration IA, intelligence collective et systèmes d’aide à la décision.",
         cta_title: "Structurez le raisonnement humain au cœur de vos plateformes.",
-        cta_1: "Découvrir Artifici", cta_2: "Discuter d’un partenariat", cta_3: "Nous contacter",
+        cta_1: "Découvrir Artifici", artifici_url: "https://artifici.ai", cta_2: "Discuter d’un partenariat", cta_3: "Nous contacter",
         footer: "© Sententiae.ai — Technologie Artifici Online Services inc.",
-        themeLabel: "Basculer le thème"
+        themeLabel: "Basculer le thème",
+        platform_name: "Plateforme collaborative d’aide à la décision",
+        home_url: "/"
       },
       en: {
         page_title: "Sententiae.ai — Argument Intelligence Engine",
         page_desc: "Sententiae, Artifici’s argument intelligence engine: structure human reasoning at the core of your platforms.",
         hero_title_html: 'Artifici’s <span class="text-amber-500">argument intelligence</span> <span class="underline decoration-amber-500 underline-offset-8">engine</span>',
         hero_p1: "Sententiae transforms human contributions into clear, actionable reasoning structures ready to inform decision-making.",
-        hero_p2: "Developed by Artifici Online Services inc., Sententiae powers our collective intelligence, decision support, and human-AI orchestration platforms, as well as selected partner solutions.",
+        hero_p2_html: 'Developed by Artifici Online Services inc., Sententiae is the engine behind our <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://platform.artifici.ai/fr-ca/argumently" target="_blank" rel="noopener noreferrer">Collaborative decision-support platform</a>. It also powers our collective intelligence and human-AI orchestration platforms, as well as selected partner solutions.',
         what_title: "What Sententiae does",
         c1_title: "Understand exchanges",
         c1_p: "Sententiae analyzes discussions, comments, documents, and free-form contributions to extract ideas, tensions, and decision signals.",
@@ -99,9 +192,11 @@
         tech_title: "An Artifici technology",
         tech_p: "Sententiae is a proprietary technology developed by Artifici Online Services inc., a Canadian company specialized in artificial intelligence, AI orchestration, collective intelligence, and decision support systems.",
         cta_title: "Put structured human reasoning at the core of your platforms.",
-        cta_1: "Discover Artifici", cta_2: "Discuss a partnership", cta_3: "Contact us",
+        cta_1: "Discover Artifici", artifici_url: "https://artifici.ai/en/", cta_2: "Discuss a partnership", cta_3: "Contact us",
         footer: "© Sententiae.ai — Artifici Online Services inc. technology",
-        themeLabel: "Toggle theme"
+        themeLabel: "Toggle theme",
+        platform_name: "Collaborative decision-support platform",
+        home_url: "/en/"
       }
     };
 
@@ -124,6 +219,10 @@
         const key = el.getAttribute('data-i18n-html');
         if (t[key]) el.innerHTML = t[key];
       });
+      document.querySelectorAll('[data-i18n-href]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-href');
+        if (t[key]) el.setAttribute('href', t[key]);
+      });
       document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
         const key = el.getAttribute('data-i18n-aria');
         if (t[key]) el.setAttribute('aria-label', t[key]);
@@ -132,10 +231,7 @@
       document.getElementById('lang-fr').classList.toggle('text-white', lang === 'fr');
       document.getElementById('lang-en').classList.toggle('bg-primary-500', lang === 'en');
       document.getElementById('lang-en').classList.toggle('text-white', lang === 'en');
-      localStorage.setItem('lang', lang);
     }
-
-    function setLang(lang) { applyLanguage(lang); }
 
     function toggleTheme() {
       document.documentElement.classList.toggle('dark');
@@ -143,8 +239,7 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-      const lang = localStorage.getItem('lang') || 'fr';
-      applyLanguage(lang);
+      applyLanguage(document.documentElement.lang);
     });
   </script>
 </head>
@@ -153,11 +248,11 @@
   <header
     class="fixed inset-x-0 top-0 z-50 backdrop-blur bg-white/85 dark:bg-primary-900/80 border-b border-primary-200 dark:border-primary-800">
     <div class="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4 gap-3">
-      <a href="#" class="text-xl font-extrabold tracking-tight">Sententiae.ai</a>
+      <a href="/" data-i18n-href="home_url" class="text-xl font-extrabold tracking-tight">Sententiae.ai</a>
       <div class="flex items-center gap-2 sm:gap-3">
         <div class="inline-flex rounded-lg border border-primary-200 dark:border-primary-700 p-1 text-xs sm:text-sm">
-          <button id="lang-fr" onclick="setLang('fr')" class="px-2 py-1 rounded-md">FR</button>
-          <button id="lang-en" onclick="setLang('en')" class="px-2 py-1 rounded-md">EN</button>
+          <a id="lang-fr" href="/" hreflang="fr" lang="fr" aria-current="page" class="px-2 py-1 rounded-md bg-primary-500 text-white">FR</a>
+          <a id="lang-en" href="/en/" hreflang="en" lang="en" class="px-2 py-1 rounded-md">EN</a>
         </div>
         <button onclick="toggleTheme()" data-i18n-aria="themeLabel" aria-label="Basculer le thème"
           class="p-2 rounded-full hover:bg-primary-100 dark:hover:bg-primary-800 transition">◐</button>
@@ -175,46 +270,46 @@
       <div class="max-w-4xl mx-auto text-center px-6">
         <h1
           class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight text-primary-800 dark:text-primary-50"
-          data-i18n-html="hero_title_html"></h1>
-        <p class="mt-8 text-lg md:text-2xl text-primary-700 dark:text-primary-200" data-i18n="hero_p1"></p>
-        <p class="mt-4 text-base md:text-lg text-primary-700 dark:text-primary-300" data-i18n="hero_p2"></p>
+          data-i18n-html="hero_title_html">Le moteur d’<span class="text-amber-500">intelligence argumentative</span> d’<span class="underline decoration-amber-500 underline-offset-8">Artifici</span></h1>
+        <p class="mt-8 text-lg md:text-2xl text-primary-700 dark:text-primary-200" data-i18n="hero_p1">Sententiae transforme les contributions humaines en structures de raisonnement claires et exploitables, prêtes à éclairer la décision.</p>
+        <p class="mt-4 text-base md:text-lg text-primary-700 dark:text-primary-300" data-i18n-html="hero_p2_html">Développé par Artifici Online Services inc., Sententiae est le moteur de notre <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://platform.artifici.ai/fr-ca/argumently" target="_blank" rel="noopener noreferrer">Plateforme collaborative d’aide à la décision</a>. Il alimente aussi nos plateformes d’intelligence collective et d’orchestration humain-IA, ainsi que certaines solutions de nos partenaires.</p>
         <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
-          <a href="https://artifici.ai" target="_blank" rel="noopener noreferrer"
+          <a href="https://artifici.ai" data-i18n-href="artifici_url" target="_blank" rel="noopener noreferrer"
             class="px-8 py-3 rounded-lg bg-primary-500 text-white font-medium hover:bg-primary-600 transition shadow-lg"
-            data-i18n="cta_1"></a>
+            data-i18n="cta_1">Découvrir Artifici</a>
           <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=WnCDb8h7N0iDQf3lxLt-ZJmnwjJlQ-FKgwnmMO-pVm9UREtBUklOVjJONjFDWlQxVjNURUZFWDVPTS4u"
             target="_blank" rel="noopener noreferrer"
             class="px-8 py-3 rounded-lg border border-primary-300 text-primary-800 hover:bg-white/70 dark:text-primary-50 dark:border-primary-700 dark:hover:bg-primary-800 transition"
-            data-i18n="cta_2"></a>
+            data-i18n="cta_2">Discuter d’un partenariat</a>
           <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=WnCDb8h7N0iDQf3lxLt-ZJmnwjJlQ-FKgwnmMO-pVm9UREtBUklOVjJONjFDWlQxVjNURUZFWDVPTS4u"
             target="_blank" rel="noopener noreferrer"
             class="px-8 py-3 rounded-lg border border-primary-300 text-primary-800 hover:bg-white/70 dark:text-primary-50 dark:border-primary-700 dark:hover:bg-primary-800 transition"
-            data-i18n="cta_3"></a>
+            data-i18n="cta_3">Nous contacter</a>
         </div>
       </div>
     </section>
 
     <section class="max-w-6xl mx-auto px-6 py-20">
-      <h2 class="text-3xl font-bold mb-12 text-center" data-i18n="what_title"></h2>
+      <h2 class="text-3xl font-bold mb-12 text-center" data-i18n="what_title">Ce que fait Sententiae</h2>
       <div class="grid md:grid-cols-3 gap-6">
         <article
           class="p-7 rounded-2xl bg-white/90 dark:bg-primary-900 border border-primary-100 dark:border-primary-700 shadow-sm hover:shadow-lg hover:-translate-y-0.5 transition duration-300">
           <div
             class="w-12 h-12 rounded-xl bg-amber-50 dark:bg-primary-800 border border-amber-200 dark:border-primary-700 flex items-center justify-center mb-5 text-amber-600 dark:text-amber-400">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
               stroke-linejoin="round" class="w-6 h-6">
               <path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z" />
               <path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1" />
             </svg>
           </div>
-          <h3 class="text-xl font-semibold text-primary-800 dark:text-primary-50 mb-2" data-i18n="c1_title"></h3>
-          <p class="text-primary-600 dark:text-primary-300" data-i18n="c1_p"></p>
+          <h3 class="text-xl font-semibold text-primary-800 dark:text-primary-50 mb-2" data-i18n="c1_title">Comprendre les échanges</h3>
+          <p class="text-primary-600 dark:text-primary-300" data-i18n="c1_p">Sententiae analyse les discussions, commentaires, documents et contributions libres pour en extraire les idées, tensions et signaux de décision.</p>
         </article>
         <article
           class="p-7 rounded-2xl bg-white/90 dark:bg-primary-900 border border-primary-100 dark:border-primary-700 shadow-sm hover:shadow-lg hover:-translate-y-0.5 transition duration-300">
           <div
             class="w-12 h-12 rounded-xl bg-amber-50 dark:bg-primary-800 border border-amber-200 dark:border-primary-700 flex items-center justify-center mb-5 text-amber-600 dark:text-amber-400">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
               stroke-linejoin="round" class="w-6 h-6">
               <circle cx="12" cy="5" r="2" />
               <circle cx="5" cy="19" r="2" />
@@ -224,14 +319,14 @@
               <path d="M12 11l6 6" />
             </svg>
           </div>
-          <h3 class="text-xl font-semibold text-primary-800 dark:text-primary-50 mb-2" data-i18n="c2_title"></h3>
-          <p class="text-primary-600 dark:text-primary-300" data-i18n="c2_p"></p>
+          <h3 class="text-xl font-semibold text-primary-800 dark:text-primary-50 mb-2" data-i18n="c2_title">Structurer le raisonnement</h3>
+          <p class="text-primary-600 dark:text-primary-300" data-i18n="c2_p">Le moteur convertit le langage naturel en représentations structurées et traçables, utiles pour comprendre les positions, comparer les options et conserver la mémoire des décisions.</p>
         </article>
         <article
           class="p-7 rounded-2xl bg-white/90 dark:bg-primary-900 border border-primary-100 dark:border-primary-700 shadow-sm hover:shadow-lg hover:-translate-y-0.5 transition duration-300">
           <div
             class="w-12 h-12 rounded-xl bg-amber-50 dark:bg-primary-800 border border-amber-200 dark:border-primary-700 flex items-center justify-center mb-5 text-amber-600 dark:text-amber-400">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
               stroke-linejoin="round" class="w-6 h-6">
               <circle cx="9" cy="8" r="3.5" />
               <path d="M2.5 20v-1.5a4 4 0 0 1 4-4h5a4 4 0 0 1 4 4V20" />
@@ -239,8 +334,8 @@
               <path d="M21.5 20v-1a3.5 3.5 0 0 0-2.5-3.35" />
             </svg>
           </div>
-          <h3 class="text-xl font-semibold text-primary-800 dark:text-primary-50 mb-2" data-i18n="c3_title"></h3>
-          <p class="text-primary-600 dark:text-primary-300" data-i18n="c3_p"></p>
+          <h3 class="text-xl font-semibold text-primary-800 dark:text-primary-50 mb-2" data-i18n="c3_title">Augmenter l’intelligence collective</h3>
+          <p class="text-primary-600 dark:text-primary-300" data-i18n="c3_p">Sententiae aide les organisations à mieux capter, organiser et valoriser les contributions humaines dans leurs processus de décision.</p>
         </article>
       </div>
     </section>
@@ -249,66 +344,65 @@
       <div class="max-w-5xl mx-auto px-6">
         <div
           class="rounded-3xl bg-gradient-to-br from-primary-50 to-white dark:from-primary-800 dark:to-primary-900 border border-primary-100 dark:border-primary-700 p-8 md:p-10">
-          <h2 class="text-3xl font-bold text-center mb-6" data-i18n="why_title"></h2>
-          <p class="text-lg text-primary-700 dark:text-primary-200 text-center mb-4" data-i18n="why_p1"></p>
-          <p class="text-base text-primary-600 dark:text-primary-300 text-center max-w-3xl mx-auto" data-i18n="why_p2">
-          </p>
+          <h2 class="text-3xl font-bold text-center mb-6" data-i18n="why_title">Pourquoi Sententiae</h2>
+          <p class="text-lg text-primary-700 dark:text-primary-200 text-center mb-4" data-i18n="why_p1">Les outils d’IA génèrent du texte. Sententiae structure le raisonnement.</p>
+          <p class="text-base text-primary-600 dark:text-primary-300 text-center max-w-3xl mx-auto" data-i18n="why_p2">Le moteur combine IA et modèles de données spécialisés pour produire une intelligence argumentative plus claire, plus explicable et plus réutilisable.</p>
         </div>
       </div>
     </section>
 
     <section class="max-w-7xl mx-auto px-6 py-20">
-      <h2 class="text-3xl font-bold text-center mb-12" data-i18n="domains_title"></h2>
+      <h2 class="text-3xl font-bold text-center mb-12" data-i18n="domains_title">Domaines d’application</h2>
       <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+        <a href="https://platform.artifici.ai/fr-ca/argumently" target="_blank" rel="noopener noreferrer"
+          class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
+          data-i18n="d1">Aide à la décision collaborative</a>
         <div
           class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
-          data-i18n="d1"></div>
+          data-i18n="d2">Intelligence collective</div>
         <div
           class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
-          data-i18n="d2"></div>
+          data-i18n="d3">Consultation et délibération</div>
         <div
           class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
-          data-i18n="d3"></div>
+          data-i18n="d4">Gouvernance organisationnelle</div>
         <div
           class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
-          data-i18n="d4"></div>
+          data-i18n="d5">Analyse de commentaires</div>
         <div
           class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
-          data-i18n="d5"></div>
+          data-i18n="d6">Priorisation d’options</div>
         <div
           class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
-          data-i18n="d6"></div>
+          data-i18n="d7">Mémoire décisionnelle</div>
         <div
           class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
-          data-i18n="d7"></div>
-        <div
-          class="p-4 rounded-xl bg-white dark:bg-primary-900 border border-primary-200 dark:border-primary-700 text-center text-sm font-medium text-primary-800 dark:text-primary-100 shadow-sm hover:border-amber-400 hover:text-amber-700 dark:hover:text-amber-400 transition duration-200"
-          data-i18n="d8"></div>
+          data-i18n="d8">Orchestration humain-IA</div>
       </div>
     </section>
 
     <section class="bg-primary-50 dark:bg-primary-800 py-20">
       <div class="max-w-4xl mx-auto text-center px-6">
-        <h2 class="text-3xl font-bold mb-6" data-i18n="tech_title"></h2>
-        <p class="text-lg text-primary-700 dark:text-primary-300 mb-8" data-i18n="tech_p"></p>
-        <a href="https://artifici.ai" target="_blank" rel="noopener noreferrer"
+        <h2 class="text-3xl font-bold mb-6" data-i18n="tech_title">Une technologie Artifici</h2>
+        <p class="text-lg text-primary-700 dark:text-primary-300 mb-8" data-i18n="tech_p">Sententiae est une technologie propriétaire développée par Artifici Online Services inc., entreprise canadienne spécialisée en intelligence artificielle, orchestration IA, intelligence collective et systèmes d’aide à la décision.</p>
+        <a href="https://artifici.ai" data-i18n-href="artifici_url" target="_blank" rel="noopener noreferrer"
           class="inline-block px-8 py-3 rounded-lg bg-primary-500 text-white font-medium hover:bg-primary-600 transition shadow-lg"
-          data-i18n="cta_1"></a>
+          data-i18n="cta_1">Découvrir Artifici</a>
       </div>
     </section>
 
     <section class="py-20">
       <div class="max-w-4xl mx-auto text-center px-6">
-        <h2 class="text-3xl md:text-4xl font-bold mb-10" data-i18n="cta_title"></h2>
+        <h2 class="text-3xl md:text-4xl font-bold mb-10" data-i18n="cta_title">Structurez le raisonnement humain au cœur de vos plateformes.</h2>
         <div class="flex flex-col sm:flex-row justify-center gap-4">
           <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=WnCDb8h7N0iDQf3lxLt-ZJmnwjJlQ-FKgwnmMO-pVm9UREtBUklOVjJONjFDWlQxVjNURUZFWDVPTS4u"
             target="_blank" rel="noopener noreferrer"
             class="px-8 py-3 rounded-lg bg-primary-500 text-white font-medium hover:bg-primary-600 transition shadow-lg"
-            data-i18n="cta_2"></a>
+            data-i18n="cta_2">Discuter d’un partenariat</a>
           <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=WnCDb8h7N0iDQf3lxLt-ZJmnwjJlQ-FKgwnmMO-pVm9UREtBUklOVjJONjFDWlQxVjNURUZFWDVPTS4u"
             target="_blank" rel="noopener noreferrer"
             class="px-8 py-3 rounded-lg border border-primary-300 text-primary-800 hover:bg-primary-50 dark:text-primary-50 dark:border-primary-700 dark:hover:bg-primary-800 transition"
-            data-i18n="cta_3"></a>
+            data-i18n="cta_3">Nous contacter</a>
         </div>
       </div>
     </section>
@@ -316,7 +410,7 @@
 
   <footer
     class="py-8 border-t border-primary-200 dark:border-primary-800 text-center text-sm text-primary-500 dark:text-primary-600"
-    data-i18n="footer"></footer>
+    data-i18n="footer">© Sententiae.ai — Technologie Artifici Online Services inc.</footer>
 </body>
 
 </html>

@@ -1,0 +1,22 @@
+# Sententiae
+
+> Sententiae is Artifici's argument intelligence engine. It transforms human contributions into clear, actionable reasoning structures ready to inform decision-making. Sententiae est le moteur d'intelligence argumentative d'Artifici : il transforme les contributions humaines en structures de raisonnement claires et exploitables, prêtes à éclairer la décision.
+
+Key facts:
+
+- Sententiae is a proprietary technology developed by Artifici Online Services inc., a Canadian company specialized in artificial intelligence, AI orchestration, collective intelligence, and decision support systems.
+- Sententiae is the engine behind Artifici's Collaborative decision-support platform (French: Plateforme collaborative d'aide à la décision). It also powers Artifici's collective intelligence and human-AI orchestration platforms, as well as selected partner solutions.
+- What it does: understands exchanges (discussions, comments, documents and free-form contributions), structures reasoning into traceable representations, and helps organizations capture, organize and leverage human contributions in decision-making.
+- Application domains: collaborative decision support, collective intelligence, consultation and deliberation, organizational governance, comment analysis, option prioritization, decision memory, human-AI orchestration.
+
+## Pages
+
+- [Sententiae.ai (English)](https://sententiae.ai/en/): overview of the engine
+- [Sententiae.ai (français)](https://sententiae.ai/): présentation du moteur
+
+## Artifici
+
+- [Collaborative decision-support platform](https://platform.artifici.ai/fr-ca/argumently): Artifici's platform powered by Sententiae (page in French)
+- [Artifici (English)](https://artifici.ai/en/): company website
+- [Artifici (français)](https://artifici.ai/): site de l'entreprise
+- [Contact / partnership](https://forms.office.com/Pages/ResponsePage.aspx?id=WnCDb8h7N0iDQf3lxLt-ZJmnwjJlQ-FKgwnmMO-pVm9UREtBUklOVjJONjFDWlQxVjNURUZFWDVPTS4u): discuss a partnership or project
