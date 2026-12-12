@@ -168,7 +168,7 @@
         data_p: "Avec le forfait Entreprise dédié de la Plateforme collaborative d’aide à la décision, les contenus transmis à Sententiae ne sont pas conservés (Zero Data Retention).",
         cta_title: "Structurez le raisonnement humain au cœur de vos plateformes.",
         cta_1: "Découvrir Artifici", artifici_url: "https://artifici.ai/", cta_2: "Discuter d’un partenariat", cta_3: "Nous contacter",
-        footer_html: '© Sententiae.ai - Technologie <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/" target="_blank" rel="noopener noreferrer">Les Services en ligne Artifici inc.</a>',
+        footer_html: '<p>Sententiae, une technologie développée par <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/">Les Services en ligne Artifici inc.</a>, à Québec.</p><ul class="mt-3 flex flex-wrap justify-center gap-x-6 gap-y-2"><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/">Artifici</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://platform.artifici.ai/fr-ca/argumently">Plateforme collaborative d’aide à la décision</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="/">Sententiae</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/confidentialite/">Politique de confidentialité</a></li></ul><p class="mt-3">© 2026 Les Services en ligne Artifici inc. Tous droits réservés.</p>',
         themeLabel: "Basculer le thème",
         platform_name: "Plateforme collaborative d’aide à la décision",
         home_url: "/",
@@ -200,7 +200,7 @@
         data_p: "With the dedicated Enterprise plan of the Collaborative decision-support platform, content sent to Sententiae is not retained (Zero Data Retention).",
         cta_title: "Put structured human reasoning at the core of your platforms.",
         cta_1: "Discover Artifici", artifici_url: "https://artifici.ai/en/", cta_2: "Discuss a partnership", cta_3: "Contact us",
-        footer_html: '© Sententiae.ai - <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/en/" target="_blank" rel="noopener noreferrer">Artifici Online Services inc.</a> technology',
+        footer_html: '<p>Sententiae, a technology developed by <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/en/">Artifici Online Services inc.</a>, in Québec City.</p><ul class="mt-3 flex flex-wrap justify-center gap-x-6 gap-y-2"><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/en/">Artifici</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://platform.artifici.ai/en-ca/platform">Collaborative decision-support platform</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="/en/">Sententiae</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/en/privacy/">Privacy policy</a></li></ul><p class="mt-3">© 2026 Artifici Online Services inc. All rights reserved.</p>',
         themeLabel: "Toggle theme",
         platform_name: "Collaborative decision-support platform",
         home_url: "/en/",
@@ -255,9 +255,15 @@
 
 <body class="antialiased bg-white dark:bg-primary-900 text-primary-900 dark:text-primary-50">
   <header
-    class="fixed inset-x-0 top-0 z-50 backdrop-blur bg-white/85 dark:bg-primary-900/80 border-b border-primary-200 dark:border-primary-800">
-    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4 gap-3">
-      <a href="/en/" data-i18n-href="home_url" class="text-xl font-extrabold tracking-tight">Sententiae.ai</a>
+    class="fixed inset-x-0 top-0 z-50 backdrop-blur bg-white/90 dark:bg-primary-900/80 border-b border-primary-200 dark:border-primary-800">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 py-3 gap-3">
+      <a href="/en/" data-i18n-href="home_url" class="flex items-center gap-3 min-w-0">
+        <span class="flex items-center flex-shrink-0 h-5 pr-3 border-r border-primary-200 dark:border-primary-700">
+          <img src="/img/artifici_noir-300x62.png" alt="Artifici" width="84" height="17" class="block w-[84px] h-auto dark:hidden" />
+          <img src="/img/artifici_blanc-300x62.png" alt="Artifici" width="84" height="17" class="hidden w-[84px] h-auto dark:block" />
+        </span>
+        <span class="text-[1.05rem] leading-tight font-extrabold tracking-[-0.02em] whitespace-nowrap text-primary-800 dark:text-primary-50">Sententiae.ai</span>
+      </a>
       <div class="flex items-center gap-2 sm:gap-3">
         <div class="inline-flex rounded-lg border border-primary-200 dark:border-primary-700 p-1 text-xs sm:text-sm">
           <a id="lang-fr" href="/" hreflang="fr" lang="fr" class="px-2 py-1 rounded-md">FR</a>
@@ -420,8 +426,13 @@
   </main>
 
   <footer
-    class="py-8 border-t border-primary-200 dark:border-primary-800 text-center text-sm text-primary-500 dark:text-primary-600"
-    data-i18n-html="footer_html">© Sententiae.ai - <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/en/" target="_blank" rel="noopener noreferrer">Artifici Online Services inc.</a> technology</footer>
+    class="py-8 border-t border-primary-200 dark:border-primary-800 text-center text-sm text-primary-500 dark:text-primary-300">
+    <a href="https://artifici.ai/en/" data-i18n-href="artifici_url" class="inline-block mb-3" aria-label="Artifici">
+      <img src="/img/artifici_noir-300x62.png" alt="Artifici" width="120" height="25" loading="lazy" class="block mx-auto w-[120px] h-auto dark:hidden" />
+      <img src="/img/artifici_blanc-300x62.png" alt="Artifici" width="120" height="25" loading="lazy" class="hidden mx-auto w-[120px] h-auto dark:block" />
+    </a>
+    <div data-i18n-html="footer_html"><p>Sententiae, a technology developed by <a class="underline decoration-amber-500 underline-offset-4 hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/en/">Artifici Online Services inc.</a>, in Québec City.</p><ul class="mt-3 flex flex-wrap justify-center gap-x-6 gap-y-2"><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/en/">Artifici</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://platform.artifici.ai/en-ca/platform">Collaborative decision-support platform</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="/en/">Sententiae</a></li><li><a class="hover:text-amber-700 dark:hover:text-amber-400 transition" href="https://artifici.ai/en/privacy/">Privacy policy</a></li></ul><p class="mt-3">© 2026 Artifici Online Services inc. All rights reserved.</p></div>
+  </footer>
 </body>
 
 </html>
