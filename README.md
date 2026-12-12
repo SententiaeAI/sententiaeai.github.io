@@ -36,7 +36,7 @@ Sententiae aide les organisations à mieux capter, organiser et valoriser les co
 
 Le moteur combine des modèles d’apprentissage machine spécialisés, développés par Artifici, et des modèles de langage pour produire une intelligence argumentative plus claire, plus explicable et plus réutilisable.
 
-Depuis 2017, l’équipe d’Artifici développe des modèles de traitement du langage naturel, notamment pour l’analyse de sentiments et l’extraction d’entités nommées. Sententiae combine plusieurs de ces modèles.
+Depuis 2017, l’équipe d’Artifici développe des modèles de traitement du langage naturel. Sententiae combine plusieurs de ces modèles.
 
 Avec le forfait Entreprise dédié de la Plateforme collaborative d’aide à la décision, les contenus transmis à Sententiae ne sont pas conservés (Zero Data Retention).
 
@@ -109,7 +109,7 @@ Sententiae helps organizations better capture, organize, and leverage human cont
 
 The engine combines specialized machine learning models developed by Artifici with language models to deliver argument intelligence that is clearer, more explainable, and more reusable.
 
-Since 2017, the Artifici team has been developing natural language processing models, including sentiment analysis and named entity recognition. Sententiae combines several of these models.
+Since 2017, the Artifici team has been developing natural language processing models. Sententiae combines several of these models.
 
 With the dedicated Enterprise plan of the Collaborative decision-support platform, content sent to Sententiae is not retained (Zero Data Retention).
 
