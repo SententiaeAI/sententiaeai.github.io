@@ -8,7 +8,8 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://sententiae.ai';
-const PLATFORM_URL = 'https://platform.artifici.ai/fr-ca/argumently';
+// Identifiant JSON-LD de la plateforme : le même que sur artifici.ai, pour que les deux sites décrivent la même entité.
+const PLATFORM_ID = 'https://artifici.ai/#platform';
 const ARTIFICI_URL = 'https://artifici.ai/';
 const PAGES = {
   fr: { file: 'index.html', url: `${SITE}/`, locale: 'fr_CA' },
@@ -49,7 +50,7 @@ function seoBlock(lang, t) {
     '@graph': [
       {
         '@type': 'Organization', '@id': `${ARTIFICI_URL}#organization`,
-        name: 'Artifici Online Services inc.', alternateName: 'Artifici', url: ARTIFICI_URL,
+        name: 'Artifici', legalName: t.legal_name, alternateName: 'Artifici.ai', url: ARTIFICI_URL,
       },
       {
         '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Sententiae.ai',
@@ -62,14 +63,14 @@ function seoBlock(lang, t) {
         publisher: { '@id': `${ARTIFICI_URL}#organization` },
       },
       {
-        '@type': 'SoftwareApplication', '@id': `${PLATFORM_URL}#platform`, name: t.platform_name,
-        url: PLATFORM_URL, applicationCategory: 'BusinessApplication',
+        '@type': 'SoftwareApplication', '@id': PLATFORM_ID, name: t.platform_name,
+        url: t.platform_url, applicationCategory: 'BusinessApplication',
         publisher: { '@id': `${ARTIFICI_URL}#organization` },
       },
       {
         '@type': 'WebPage', '@id': `${page.url}#webpage`, url: page.url, name: t.page_title,
         description: t.page_desc, inLanguage: lang, isPartOf: { '@id': `${SITE}/#website` },
-        about: { '@id': `${SITE}/#sententiae` }, mentions: { '@id': `${PLATFORM_URL}#platform` },
+        about: { '@id': `${SITE}/#sententiae` }, mentions: { '@id': PLATFORM_ID },
       },
     ],
   };
